@@ -15,4 +15,17 @@ Task: Design a page that should take two text fields State and City of USA and d
    button Weather Details for fetching all the details of the entered city weather at that particular time.
 
 Steps and Outputs Screenshots:
-1.Weather_Forecast Project:
+1. Weather_Forecast Project:
+![](https://raw.githubusercontent.com/sheriaravind/ASE-ICP2/master/Documentation/Images/Weather_Forecast%20Project.PNG)
+
+2. Startup page:
+![](https://raw.githubusercontent.com/sheriaravind/ASE-ICP2/master/Documentation/Images/Startup_Page.PNG)
+
+3. Providing the city name and state code values and hit weather details button for the details:
+![](https://raw.githubusercontent.com/sheriaravind/ASE-ICP2/master/Documentation/Images/Values.PNG)
+
+4. Phoenix Weather Details. 
+![](https://raw.githubusercontent.com/sheriaravind/ASE-ICP2/master/Documentation/Images/Phoenix_Weather.PNG)
+
+5. Miami Weather Details.
+![](https://raw.githubusercontent.com/sheriaravind/ASE-ICP2/master/Documentation/Images/Miami_Weather.PNG)
