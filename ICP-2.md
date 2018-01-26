@@ -1,5 +1,9 @@
 Name - Aravind Sheri, Class_id - 36, Lab_id - 10-2
 
+Technical Partner - Sharath Koppu, Class-id -13, Lab_id - 10-2
+Link to WIKI Page if ICP-2.
+https://github.com/sharathk91/ASE-ICP-Spring-2018/wiki/ICP-%232:-Weather-Details-API 
+
 Advanced Software Engineering ICP2.
 
 Task: Design a page that should take two text fields State and City of USA and display the weather details.
